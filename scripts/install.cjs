@@ -54,9 +54,9 @@ else{
 }
 
 console.log('\n[install] 本地安装与验证完成 ✓');
-console.log('下一步：');
+console.log('本地做题：运行 npm run serve:mock，然后打开 http://127.0.0.1:8788 。做题期间保持终端开启。');
+console.log('需要跨设备同步时，再按 docs/DEPLOYMENT.md 部署到自己的云环境：');
 console.log('  1. 复制 .env.example 为 .env，填入你自己的 CloudBase 环境 ID、UID 和邮箱。');
 console.log('  2. npx tcb login');
 console.log('  3. node scripts/deploy.cjs --dry-run   # 先预览将执行的云端命令');
 console.log('  4. node scripts/deploy.cjs             # 确认后部署（会创建/更新云资源并公开站点）');
-console.log('  本地静态预览（不含云同步）：npm run serve  → http://127.0.0.1:8787');
